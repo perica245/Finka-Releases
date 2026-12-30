@@ -1,9 +1,13 @@
 # Finka для Broken Arrow
 
-**2.0 «Попович» · Открытая бета 1**  
+**2.0 «Попович» · Открытая бета 2**  
 Мод Pagner для версии Broken Arrow в Steam на Windows x64.
 
 [**Скачать FinkaLauncher.exe**](https://github.com/perica245/Finka-Releases/releases/latest/download/FinkaLauncher.exe) · [Все выпуски](https://github.com/perica245/Finka-Releases/releases)
+
+### Обновление с Beta 1
+
+Закройте игру и нажмите **Проверить и установить** в прежнем лаунчере. Для стандартной Beta 1 обновится один пакет (4,18 МБ). В Beta 2 исправлен фильтр Канады в редакторе дек и расширен английский перевод кампании Army General.
 
 ### Установка
 
@@ -33,3 +37,4 @@
 ### Благодарности
 
 Pagner — автор Finka. Спасибо zapasnojbanan, команде SFP / FFP, Москвичу (UkraineBrigades / NEU), авторам моделей и инструментов сообщества. В сборке используются [MelonLoader 0.7.3](https://github.com/LavaGang/MelonLoader/releases/tag/v0.7.3), MLModelMod, MLIconMod и MLMapMod. Это неофициальная модификация, требуется установленная игра.
+
